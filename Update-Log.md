@@ -1,3 +1,18 @@
+# Update v1.0.1
+
+## Changes
+
+### Removed
+
+- ~~Printing online users every minute~~ (Removed)
+
+### Update
+- Updated Logout
+
+## ToDo List
+
+- [ ] Fix online user counting
+
 # Update v1.0.0
 
 ## Changes
@@ -9,5 +24,3 @@
 ## ToDo List
 
 - [ ] Functional Chat
-
-
